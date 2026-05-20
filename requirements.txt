@@ -1,0 +1,17 @@
+# Core web framework
+fastapi
+
+# High-performance ASGI server to run the FastAPI app
+uvicorn
+
+# Handles the Google OAuth 2.0 authentication flow
+authlib
+
+# Cryptographically signs and verifies session tokens
+itsdangerous
+
+# Loads configuration variables from the .env file
+python-dotenv
+
+# Asynchronous HTTP client, required by Authlib for background requests to Google
+httpx
